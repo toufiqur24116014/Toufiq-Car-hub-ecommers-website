@@ -1,0 +1,203 @@
+========================================================================
+TOUFIQ CAR HUB BD - ALL VEHICLE PHOTOS LIST (25 Vehicles)
+Generated on: 2026-12-04 15:42:33
+========================================================================
+
+------------------------------------------------------------------------
+SERIES: 3 SERIES
+------------------------------------------------------------------------
+
+1. BMW 318i SE Executive (2020)
+   DB ID     : #26
+   Color     : Mediterranean Blue
+   Price     : BDT 6,200,000
+   Photo URL : https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1000&q=85
+
+2. BMW 320i M Sport (2021)
+   DB ID     : #27
+   Color     : Alpine White
+   Price     : BDT 8,200,000
+   Photo URL : https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1000&q=85
+
+3. BMW 330e Plug-in Hybrid (2022)
+   DB ID     : #28
+   Color     : Mineral Grey Metallic
+   Price     : BDT 9,800,000
+   Photo URL : https://images.unsplash.com/photo-1508974239320-0a029497e820?auto=format&fit=crop&w=1000&q=85
+
+4. BMW M340i xDrive (2023)
+   DB ID     : #29
+   Color     : Portimao Blue
+   Price     : BDT 12,800,000
+   Photo URL : https://images.unsplash.com/photo-1539762407054-0750b876fd89?auto=format&fit=crop&w=1000&q=85
+
+5. BMW M3 Competition (2023)
+   DB ID     : #30
+   Color     : Isle of Man Green Metallic
+   Price     : BDT 18,500,000
+   Photo URL : https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1000&q=85
+
+------------------------------------------------------------------------
+SERIES: 5 SERIES
+------------------------------------------------------------------------
+
+6. BMW 520i Luxury Line (2021)
+   DB ID     : #31
+   Color     : Black Sapphire Metallic
+   Price     : BDT 9,500,000
+   Photo URL : https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=1000&q=85
+
+7. BMW 530e M Sport Hybrid (2022)
+   DB ID     : #32
+   Color     : Glacier Silver Metallic
+   Price     : BDT 11,800,000
+   Photo URL : https://images.unsplash.com/photo-1520050206274-a1ae44613e6d?auto=format&fit=crop&w=1000&q=85
+
+8. BMW 540i xDrive Executive (2022)
+   DB ID     : #33
+   Color     : Phytonic Blue Metallic
+   Price     : BDT 14,200,000
+   Photo URL : https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1000&q=85
+
+9. BMW M550i xDrive V8 (2023)
+   DB ID     : #34
+   Color     : Carbon Black Metallic
+   Price     : BDT 18,800,000
+   Photo URL : https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1000&q=85
+
+10. BMW M5 Competition Super Saloon (2023)
+   DB ID     : #35
+   Color     : Motegi Red Metallic
+   Price     : BDT 24,500,000
+   Photo URL : https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1000&q=85
+
+------------------------------------------------------------------------
+SERIES: 7 SERIES
+------------------------------------------------------------------------
+
+11. BMW 730Li Pure Excellence (2020)
+   DB ID     : #36
+   Color     : Mineral White Metallic
+   Price     : BDT 16,000,000
+   Photo URL : https://images.unsplash.com/photo-1570172464486-f5e3cb85d0b6?auto=format&fit=crop&w=1000&q=85
+
+12. BMW 740Li M Sport (2021)
+   DB ID     : #37
+   Color     : Black Sapphire Metallic
+   Price     : BDT 19,500,000
+   Photo URL : https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1000&q=85
+
+13. BMW 745Le xDrive Hybrid (2022)
+   DB ID     : #38
+   Color     : Bernina Grey Amber Effect
+   Price     : BDT 22,500,000
+   Photo URL : https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=85
+
+14. BMW 750Li xDrive Individual (2022)
+   DB ID     : #39
+   Color     : Tanzanite Blue II Metallic
+   Price     : BDT 27,500,000
+   Photo URL : https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=1000&q=85
+
+15. BMW M760Li xDrive V12 Excellence (2023)
+   DB ID     : #40
+   Color     : Frozen Dark Silver Matt
+   Price     : BDT 36,000,000
+   Photo URL : https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1000&q=85
+
+------------------------------------------------------------------------
+SERIES: X SERIES
+------------------------------------------------------------------------
+
+16. BMW X1 sDrive20i xLine (2021)
+   DB ID     : #41
+   Color     : Storm Bay Metallic
+   Price     : BDT 7,200,000
+   Photo URL : https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1000&q=85
+
+17. BMW X3 xDrive30i M Sport (2022)
+   DB ID     : #42
+   Color     : Phytonic Blue Metallic
+   Price     : BDT 11,200,000
+   Photo URL : https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1000&q=85
+
+18. BMW X5 xDrive40i M Sport (2022)
+   DB ID     : #43
+   Color     : Carbon Black Metallic
+   Price     : BDT 17,500,000
+   Photo URL : https://images.unsplash.com/photo-1556189250-72ba954cfc2b?auto=format&fit=crop&w=1000&q=85
+
+19. BMW X6 xDrive40i Sports Coupe (2023)
+   DB ID     : #44
+   Color     : Flamenco Red Brilliant Effect
+   Price     : BDT 19,800,000
+   Photo URL : https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1000&q=85
+
+20. BMW X7 xDrive40i Pure Excellence (7-Seater) (2023)
+   DB ID     : #45
+   Color     : Mineral White Metallic
+   Price     : BDT 26,500,000
+   Photo URL : https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1000&q=85
+
+------------------------------------------------------------------------
+SERIES: M POWER
+------------------------------------------------------------------------
+
+21. BMW M2 Competition Coupe (2021)
+   DB ID     : #46
+   Color     : Long Beach Blue Metallic
+   Price     : BDT 13,500,000
+   Photo URL : https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&w=1000&q=85
+
+22. BMW M4 Competition Coupe (2022)
+   DB ID     : #47
+   Color     : Sao Paulo Yellow
+   Price     : BDT 19,200,000
+   Photo URL : https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1000&q=85
+
+23. BMW M8 Competition Gran Coupe (2023)
+   DB ID     : #48
+   Color     : Frozen Deep Black Metallic
+   Price     : BDT 29,000,000
+   Photo URL : https://images.unsplash.com/photo-1616422285623-13ff0162193c?auto=format&fit=crop&w=1000&q=85
+
+24. BMW i4 M50 Gran Coupe (All-Electric) (2023)
+   DB ID     : #49
+   Color     : Portimao Blue Frozen Matt
+   Price     : BDT 15,500,000
+   Photo URL : https://images.unsplash.com/photo-1562911791-c7a97b729ec5?auto=format&fit=crop&w=1000&q=85
+
+25. BMW iX xDrive50 Flagship SAV (All-Electric) (2024)
+   DB ID     : #50
+   Color     : Oxide Grey Metallic
+   Price     : BDT 23,000,000
+   Photo URL : https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=1000&q=85
+
+========================================================================
+RAW PHOTO URLS ONLY (Quick Copy List)
+========================================================================
+1. https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1000&q=85
+2. https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1000&q=85
+3. https://images.unsplash.com/photo-1508974239320-0a029497e820?auto=format&fit=crop&w=1000&q=85
+4. https://images.unsplash.com/photo-1539762407054-0750b876fd89?auto=format&fit=crop&w=1000&q=85
+5. https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1000&q=85
+6. https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=1000&q=85
+7. https://images.unsplash.com/photo-1520050206274-a1ae44613e6d?auto=format&fit=crop&w=1000&q=85
+8. https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1000&q=85
+9. https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1000&q=85
+10. https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1000&q=85
+11. https://images.unsplash.com/photo-1570172464486-f5e3cb85d0b6?auto=format&fit=crop&w=1000&q=85
+12. https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1000&q=85
+13. https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=85
+14. https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=1000&q=85
+15. https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1000&q=85
+16. https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1000&q=85
+17. https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1000&q=85
+18. https://images.unsplash.com/photo-1556189250-72ba954cfc2b?auto=format&fit=crop&w=1000&q=85
+19. https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1000&q=85
+20. https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1000&q=85
+21. https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&w=1000&q=85
+22. https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1000&q=85
+23. https://images.unsplash.com/photo-1616422285623-13ff0162193c?auto=format&fit=crop&w=1000&q=85
+24. https://images.unsplash.com/photo-1562911791-c7a97b729ec5?auto=format&fit=crop&w=1000&q=85
+25. https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=1000&q=85
